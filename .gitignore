@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (recommended)
+venv/
+.venv/
+env/
+
+# IDE files (optional)
+.vscode/
+.idea/
